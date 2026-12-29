@@ -1,4 +1,4 @@
-# zzcollab render-report.yml v0.4.3
+# zzcollab render-report.yml v0.5.0
 #
 # Tier 3 (render) for all zzcollab research compendia. Self-adapting: the
 # environment backend is detected at run time from artifact presence, so the
